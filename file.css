@@ -1,0 +1,680 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+.just>.butn {
+  margin-left: 2px;
+}
+
+.search-input {
+  display: none;
+  margin-right: 10px;
+}
+
+.search-container.active .search-input {
+  display: block;
+}
+
+.search-icon {
+  cursor: pointer;
+  margin-left: 10px;
+  width: 18px;
+}
+
+.just>.butn {
+  margin-left: 2px;
+}
+
+.heroCard {
+  height: auto;
+}
+
+.bordr {
+  border-radius: 20px;
+}
+
+.align-centr {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.heroText>.fontType {
+  margin: 0;
+  padding: 0;
+}
+
+.fontType {
+  font-family: "DM Sans", sans-serif;
+  font-size: 60px;
+  font-weight: bold;
+}
+
+span {
+  color: #09B451;
+}
+
+.get-button {
+  border-radius: 5px;
+  padding: 12px 27px;
+  color: white;
+  font-weight: 600;
+  font-family: "DM Sans", sans-serif;
+  background-color: #09B451;
+}
+
+/* green line in background of hero section */
+.heroCard {
+  background:
+    /* Gradient for remaining area */
+    linear-gradient(to bottom,
+      rgba(255, 255, 255, 0.532),
+      #cfe4cf64
+      /* #5ea075  */
+    ),
+    /* Darker spot in bottom-left */
+    radial-gradient(circle at bottom left, rgba(137, 196, 137, 0.327), transparent 70%),
+    /* Your bar image (left side) */
+    url("./images/bgFrame.png");
+  background-repeat: no-repeat, no-repeat, no-repeat;
+  background-position: top center, bottom left, right center;
+  background-size: cover, cover, contain;
+  border-radius: 50px;
+}
+
+.heroImage {
+  position: relative;
+  /* container ko relative banaya */
+  width: 70%;
+  /* max-width: 1200px; */
+  margin: 0 auto;
+}
+
+.heroImage img {
+  width: 100%;
+  display: block;
+}
+
+.leftCard {
+  position: absolute;
+  top: 40%;
+  /* girl image ke upar set karne ke liye */
+  left: -20%;
+  /* left side pe */
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  max-width: 280px;
+}
+
+.leftCard p {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.leftCard span {
+  /* color: #ff6a00; */
+  font-weight: bold;
+}
+
+.profileRC {
+  display: flex;
+  margin-top: 12px;
+}
+
+.profileRC img {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  margin-left: -10px;
+}
+
+.profileRC img:first-child {
+  margin-left: 0;
+}
+
+.rightCard {
+  position: absolute;
+  /* so it stays on top of the girl image */
+  bottom: 50px;
+  /* adjust placement */
+  right: -10%;
+  /* adjust placement */
+
+  width: 129px;
+  height: 146px;
+
+  background: #fff;
+  /* optional: card background */
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 8px;
+}
+
+.rightCard img {
+  width: 24px;
+  /* smaller icon */
+  height: 24px;
+  margin-bottom: 6px;
+}
+
+.rightCard h1 {
+  font-size: 20px;
+  /* adjust font */
+  margin: 0;
+}
+
+.rightCard p {
+  font-size: 12px;
+  /* small text to fit */
+  margin: 4px 0 0 0;
+}
+
+.mainGirl {
+  border-radius: 30px;
+}
+
+.bord-green {
+  border: 2px solid #DDFFFF;
+  background-color: #DDFFFF;
+}
+
+.wid-hi {
+  width: 24px;
+  height: 24px;
+  align-items: center;
+}
+
+.radii-bg {
+  width: 35px;
+  height: 35px;
+  border-radius: 50px;
+  background-color: #09B451;
+}
+
+.cardss {
+  border-radius: 5px;
+}
+
+/* selection section */
+.selection {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  align-items: center;
+  /* flex-wrap: wrap; */
+}
+
+.firstPara {
+  font-size: 32px;
+  font-weight: 600;
+  flex: 1;
+  /* baaki bachi jagah le */
+  min-width: 0;
+  /* allow wrapping */
+  word-break: break-word;
+  /* chhoti screen pe wrap hoga */
+}
+
+.secondPara {
+  font-size: 24px;
+  font-weight: 400;
+  text-align: center;
+  white-space: nowrap;
+  /* kabhi break na ho */
+  flex-shrink: 0;
+  /* chhoti screen pe bhi squeeze na ho */
+}
+
+/* scroll view of courses */
+.courses-container {
+  display: flex;
+  overflow-x: auto;
+  gap: 20px;
+  padding: 10px;
+  scroll-behavior: smooth;
+}
+
+.courses-container::-webkit-scrollbar {
+  height: 8px;
+}
+
+.courses-container::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 4px;
+}
+
+.course-card {
+  min-width: 220px;
+  height: 280px;
+  border-radius: 12px;
+  background: #eee;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  font-weight: bold;
+  color: #fff;
+  cursor: pointer;
+}
+
+.marketing {
+  background-image: url(./images/marketing.png);
+  background-size: cover;
+  /* pura card cover kare */
+  background-position: center;
+  /* beech me image ho */
+  background-repeat: no-repeat;
+  /* repeat na ho */
+}
+
+.programming {
+  background-image: url(./images/programming.jpeg);
+  background-size: cover;
+  /* pura card cover kare */
+  background-position: center;
+  /* beech me image ho */
+  background-repeat: no-repeat;
+  /* repeat na ho */
+}
+
+.design {
+  background-image: url(./images/designing.jpeg);
+}
+
+.technology {
+  background-image: url(./images/technology.jpg);
+  background-size: cover;
+  /* pura card cover kare */
+  background-position: center;
+  /* beech me image ho */
+  background-repeat: no-repeat;
+  /* repeat na ho */
+}
+
+.photography {
+  background-image: url(./images/photography.webp);
+  background-size: cover;
+  /* pura card cover kare */
+  background-position: right;
+  /* beech me image ho */
+  background-repeat: no-repeat;
+  /* repeat na ho */
+}
+
+.freelancing {
+  background-image: url(./images/freelancing.jpeg);
+  background-size: cover;
+  /* pura card cover kare */
+  background-position: bottom;
+  /* beech me image ho */
+  background-repeat: no-repeat;
+  /* repeat na ho */
+}
+
+.analysis {
+  background-image: url(./images/analysis.png);
+  background-size: cover;
+  /* pura card cover kare */
+  background-position: center;
+  /* beech me image ho */
+  background-repeat: no-repeat;
+  /* repeat na ho */
+}
+
+.ai {
+  background-image: url(./images/a_i.jpeg);
+  background-size: cover;
+  /* pura card cover kare */
+  background-position: center;
+  /* beech me image ho */
+  background-repeat: no-repeat;
+  /* repeat na ho */
+}
+
+/* to remove the scroll bar */
+.courses-container::-webkit-scrollbar {
+  display: none;
+  /* Chrome/Edge */
+}
+
+.courses-container {
+  scrollbar-width: none;
+  /* Firefox */
+}
+
+/* choice of courses containing dropdown */
+.choiceContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.choiceText {
+  text-transform: capitalize;
+  font-weight: 600;
+  font-size: 32px;
+}
+
+.butn {
+  background-color: #09B451;
+  border-radius: 50px;
+  color: white;
+}
+
+/* cards of choices */
+.uppderData {
+  display: flex;
+  justify-content: space-between;
+  gap: 1px;
+}
+
+.part1 {
+  font-weight: 500;
+  font-size: 24px;
+  text-transform: capitalize;
+  text-align: left;
+}
+
+.partNum {
+  font-weight: 400;
+  font-size: 16px;
+}
+
+.partimg>img {
+  width: 18px;
+  height: 18px;
+}
+
+.part2 {
+  display: flex;
+  align-items: center;
+}
+
+.lowerData {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.lDS {
+  display: flex;
+}
+
+.fDS-img>img {
+  background-color: #09B451;
+  height: 16px;
+  width: 16px;
+}
+
+.fDF-text {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.lDT {
+  color: #09B451;
+  font-weight: 600;
+  font-size: 24px;
+}
+
+.lDF {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.choice_card .card {
+  height: 350px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.choice_card>img {
+  height: 215px;
+  width: 391px;
+}
+
+.choice_card .card {
+  width: 100%;
+  max-width: 390px;
+  height: 405px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin: auto 0;
+  box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+}
+
+.card-img-top {
+  height: 215px;
+  object-fit: cover;
+  border-top-left-radius: 0.5rem;
+  border-top-right-radius: 0.5rem;
+}
+
+/* skills */
+.text-trans {
+  text-transform: capitalize;
+  color: black;
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.desktop-text {
+  display: inline;
+}
+
+.mobile-text {
+  display: none;
+}
+
+/* horizontal scroll view  */
+/* .slider-container {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+.cards-wrapper {
+  gap: 15px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+}
+.cards-wrapper::-webkit-scrollbar { */
+/* display: none; scrollbar hata diya */
+/* } */
+/* .left-btn, .right-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  background: #09B451;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 50%;
+}
+.left-btn { left: -20px; }
+.right-btn { right: -20px; } */
+/* side by side section  */
+.sideSection {
+  position: relative;
+  display: inline-block;
+  width: 430px;
+  height: 461px;
+}
+
+.sideSection img.College {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.rightCard {
+  position: absolute;
+  bottom: 20%;
+  left: 95%;
+  transform: translateX(-50%);
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  border-radius: 6.8px 6.8px 17.2px 6.8px;
+}
+
+.education {
+  text-transform: capitalize;
+  font-weight: 600;
+  font-size: 32px;
+}
+
+.collegeGirl {
+  border-radius: 28.9px 28.9px 72.3px 28.9px;
+}
+
+/* right section  */
+.itemImg {
+  background-color: #DDFFFF;
+  width: 40px;
+  height: 40px;
+  border-radius: 30px;
+  display: grid;
+  place-items: center;
+}
+
+.listItem {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.rightSection>h1 {
+  text-transform: capitalize;
+  font-size: 48px;
+}
+
+.listText {
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.sideBy {
+  display: flex;
+  gap: 120px;
+}
+/* review */
+.review{
+  font-weight: 600;
+  font-size: 32px;
+  text-align: center;
+} 
+/* review cards */
+.upperRT{
+  font-weight: 700;
+  font-size: 48px;
+  text-transform: capitalize;
+}
+.symbol{
+  width: 50px;
+  height: 50px;
+  border-radius: 30px;
+  border: 2px solid #09B451;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.symbol> img{
+  width: 30px;
+  height: 30px;
+}
+.lowerRT{
+  display: flex;
+  gap: 60px;
+}
+.upImg> img{
+  width: 70px;
+  height: 70px;
+  border-radius: 40px;
+}
+.sizing{
+  width: 400px;
+  height: 250px;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+
+}
+.profession{
+  font-weight: 600;
+  font-style: 18px;
+  color: #09B451;
+}
+.namees{
+  font-weight: 700;
+  font-size: 20px;
+}
+.reviewCards{
+  display: flex;
+  gap: 100px;
+}
+.reviewSecions{
+  display: flex;
+  gap: 100px;
+}
+.upp{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.upName p {
+  margin: 0;
+}
+.inst{
+  font-weight: 700;
+  font-size: 32px;
+}
+
+@media (max-width: 768px) {
+  .desktop-text {
+    display: none;
+  }
+
+  .mobile-text {
+    display: inline;
+    font-size: 20px;
+  }
+}
+@media (max-width: 768px) {
+  .sideBy {
+    display: block;     
+  }
+  .brTag{
+    display: none;
+  }
+  .reviewSecions{
+    display: block;
+  }
+  .reviewCards{
+    display: block;
+    margin-top: 5px;
+  }
+  .reviewText{
+    margin-bottom: 5px;
+    display: flex;
+    align-items: center;
+  }
+  .upperRT{
+    font-size: 36px;
+  }
+  .breakd{
+    display: none;
+  }
+}
